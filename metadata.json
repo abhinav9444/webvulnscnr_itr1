@@ -1,0 +1,5 @@
+{
+  "name": "AI Vulnerability Scanner",
+  "description": "A web application that uses AI to simulate a vulnerability scan on a target URL and generates a detailed security report. Users can select various vulnerability types to test for and receive a visualized report of potential findings.",
+  "requestFramePermissions": []
+}
